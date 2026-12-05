@@ -124,7 +124,7 @@
 
   - summary: |
     Проверка адаптивности на мобильном разрешении
-  status: pass
+  status: fail
 
   - summary: |
     Проверка работы сайта в Chrome
