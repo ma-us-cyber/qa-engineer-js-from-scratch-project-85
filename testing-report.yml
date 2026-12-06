@@ -1,172 +1,172 @@
-  - summary: |
+- summary: |
     Проверка успешной авторизации через GitHub
   status: pass
 
-  - summary: |
+- summary: |
     Проверка успешной регистрации и авторизации по email и паролю
   status: pass
 
-  - summary: |
+- summary: |
     Проверка отмены авторизации через GitHub
   status: pass
 
-  - summary: |
+- summary: |
     Проверка входа с неверным паролем
   status: pass
 
-  - summary: |
+- summary: |
     Проверка успешного редактирования профиля
   status: pass
 
-  - summary: |
+- summary: |
     Проверка успешного изменения настроек интерфейса
   status: pass
 
-  - summary: |
+- summary: |
     Проверка игры без регистрации в режиме гостя
   status: pass
 
-  - summary: |
+- summary: |
     Проверка успешного создания игры со случайным соперником
   status: pass
 
-  - summary: |
+- summary: |
     Проверка успешного создания игры с ботом
   status: pass
 
-  - summary: |
+- summary: |
     Проверка успешного приглашения друга по ссылке
   status: pass
 
-  - summary: |
+- summary: |
     Проверка того, что у обоих игроков одинаковая задача
   status: pass
 
-  - summary: |
+- summary: |
     Проверка выбора языка программирования перед поединком
   status: pass
 
-  - summary: |
+- summary: |
     Проверка прохождения верного решения через все тесты
   status: pass
 
-  - summary: |
+- summary: |
     Проверка того, что побеждает игрок, первым отправивший решение, прошедшее все тесты
   status: pass
 
-  - summary: |
+- summary: |
     Проверка того, что неверное решение не завершает игру
   status: pass
 
-  - summary: |
+- summary: |
     Проверка видимости кода соперника в реальном времени
   status: pass
 
-  - summary: |
+- summary: |
     Проверка завершения игры поражением при сдаче игрока
   status: pass
 
-  - summary: |
+- summary: |
     Проверка создания новой комнаты при запросе и принятии реванша
   status: pass
 
-  - summary: |
+- summary: |
     Проверка отказа соперника от реванша
   status: pass
 
-  - summary: |
+- summary: |
     Проверка доступности чата участникам и зрителям
   status: pass
 
-  - summary: |
+- summary: |
     Проверка наблюдения за чужой игрой в прямом эфире
   status: pass
 
-  - summary: |
+- summary: |
     Проверка того, что зритель не может вмешиваться в игру
   status: pass
 
-  - summary: |
+- summary: |
     Проверка увеличения рейтинга игрока после победы
   status: pass
 
-  - summary: |
+- summary: |
     Проверка актуализации позиции в таблице лидеров после победы
   status: pass
 
-  - summary: |
+- summary: |
     Проверка отображения списка сыгранных игр в истории
   status: pass
 
-  - summary: |
+- summary: |
     Проверка корректного расчёта личной статистики игрока
   status: pass
 
-  - summary: |
+- summary: |
     Проверка регистрации игрока в турнире
   status: pass
 
-  - summary: |
+- summary: |
     Проверка обновления турнирной сетки после раунда
   status: pass
 
-  - summary: |
+- summary: |
     Проверка скорости загрузки и доступности интерфейса главной страницы
   status: pass
 
-  - summary: |
+- summary: |
     Проверка HTTPS-соединения
   status: pass
 
-  - summary: |
+- summary: |
     Проверка защиты от XSS в чате
   status: pass
 
-  - summary: |
+- summary: |
     Проверка адаптивности на мобильном разрешении
   status: fail
 
-  - summary: |
+- summary: |
     Проверка работы сайта в Chrome
   status: pass
 
-  - summary: |
+- summary: |
     Проверка работы сайта в Firefox
   status: pass
 
-  - summary: |
+- summary: |
     Проверка работы сайта в Safari
   status: pass
 
-  - summary: |
+- summary: |
     Проверка нагрузочного тестирования: около 1000 одновременных пользователей
   status: pass
 
-  - summary: |
+- summary: |
     Проверка синхронизации состояния игры между двумя игроками
   status: pass
 
-  - summary: |
+- summary: |
     Проверка восстановления состояния игры после обрыва соединения
   status: pass
 
-  - summary: |
+- summary: |
     Проверка переключения языка интерфейса
   status: fail
 
-  - summary: |
+- summary: |
     Проверка недоступности кода игры для неучастников в интерфейсе
   status: pass
 
-  - summary: |
+- summary: |
     Проверка сохранения состояния игры у гостя после перезагрузки страницы
   status: pass
 
-  - summary: |
+- summary: |
     Проверка завершения игры при выходе соперника
   status: pass
 
-  - summary: |
+- summary: |
     Проверка наличия на сайте доступа к записи завершенной игры, в которой участвовал пользователь
   status: pass
 
