@@ -38,7 +38,7 @@ cd qa-engineer-js-from-scratch-project-85
 
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
 Этот репозиторий используется для ручного тестирования работающего сайта . Здесь хранятся чек-листы, тест-кейсы и результаты проверок.
-1. Требования описаны в `requirements.yml`.
+1. Требования описаны в `requirements.yml`.https://github.com/ma-us-cyber/qa-engineer-js-from-scratch-project-85/blob/main/requirements.yml
 2. Проверки выполняются по кейсам из `test-cases.yml`.
 3. Результаты прогонов фиксируются в `testing-report.yml`.
 ---
